@@ -1,1 +1,3 @@
 /src/output.css linguist-generated
+*.css linguist-vendored
+dist/** linguist-generated=false
