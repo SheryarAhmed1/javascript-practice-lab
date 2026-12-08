@@ -1,3 +1,7 @@
-/src/output.css linguist-generated
-*.css linguist-vendored
-dist/** linguist-generated=false
+# Exclude CSS source and generated output from language statistics.
+/src/*.css linguist-vendored
+/dist/**/*.css linguist-vendored
+
+# Include the HTML and JavaScript mini-project sources in language statistics.
+/dist/**/*.html linguist-generated=false
+/dist/**/*.js linguist-generated=false
